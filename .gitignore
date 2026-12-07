@@ -1,0 +1,8 @@
+node_modules/
+dist/
+artifacts/
+.env
+.env.*
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

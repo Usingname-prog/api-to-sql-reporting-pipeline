@@ -1,0 +1,149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "demo-a",
+      "properties": {
+        "type": "earthquake",
+        "time": 1767589800000,
+        "updated": 1767607200000,
+        "mag": 4.8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142,
+          -8,
+          40
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-b",
+      "properties": {
+        "type": "earthquake",
+        "time": 1767651300000,
+        "updated": 1767686400000,
+        "mag": 5.2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          60,
+          30,
+          10
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-c",
+      "properties": {
+        "type": "earthquake",
+        "time": 1767701700000,
+        "updated": 1767715200000,
+        "mag": 6.1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140,
+          12,
+          120
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-d",
+      "properties": {
+        "type": "earthquake",
+        "time": 1767834000000,
+        "updated": 1767855600000,
+        "mag": 5.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80,
+          -4,
+          350
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-e",
+      "properties": {
+        "type": "earthquake",
+        "time": 1767909540000,
+        "updated": 1767909600000,
+        "mag": 5.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71,
+          -30,
+          70
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-c",
+      "properties": {
+        "type": "earthquake",
+        "time": 1767701700000,
+        "updated": 1767758400000,
+        "mag": 6.3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140,
+          12,
+          125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-invalid",
+      "properties": {
+        "type": "earthquake",
+        "time": 1767610800000,
+        "updated": 1767621600000,
+        "mag": 4.9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          190,
+          20,
+          45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "demo-quarry",
+      "properties": {
+        "type": "quarry blast",
+        "time": 1767722400000,
+        "updated": 1767726000000,
+        "mag": 4.6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40,
+          40,
+          1
+        ]
+      }
+    }
+  ]
+}

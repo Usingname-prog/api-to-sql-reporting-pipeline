@@ -1,0 +1,47 @@
+{
+  "catalog": "demo",
+  "window_utc": {
+    "from": "2026-01-05",
+    "to_exclusive": "2026-01-09"
+  },
+  "minimum_magnitude": 4.5,
+  "summary": {
+    "earthquakes": 5,
+    "mean_magnitude": 5.44,
+    "max_magnitude": 6.3,
+    "deepest_km": 350,
+    "shallow": 2,
+    "intermediate": 2,
+    "deep": 1
+  },
+  "daily": [
+    {
+      "day": "2026-01-05",
+      "earthquakes": 2,
+      "mean_magnitude": 5,
+      "max_magnitude": 5.2,
+      "deepest_km": 40
+    },
+    {
+      "day": "2026-01-06",
+      "earthquakes": 1,
+      "mean_magnitude": 6.3,
+      "max_magnitude": 6.3,
+      "deepest_km": 125
+    },
+    {
+      "day": "2026-01-07",
+      "earthquakes": 0,
+      "mean_magnitude": null,
+      "max_magnitude": null,
+      "deepest_km": null
+    },
+    {
+      "day": "2026-01-08",
+      "earthquakes": 2,
+      "mean_magnitude": 5.45,
+      "max_magnitude": 5.9,
+      "deepest_km": 350
+    }
+  ]
+}
